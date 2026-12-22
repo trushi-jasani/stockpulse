@@ -1,4 +1,4 @@
-package org.stockpulse.stockpulse;
+package com.stockpulse;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

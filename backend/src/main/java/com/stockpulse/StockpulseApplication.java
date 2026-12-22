@@ -1,4 +1,4 @@
-package org.stockpulse.stockpulse;
+package com.stockpulse;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
