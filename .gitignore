@@ -1,8 +1,11 @@
 HELP.md
 .env
+
+.env.*
+!.env.example
 target/
 .mvn/wrapper/maven-wrapper.jar
-.env
+
 !**/src/main/**/target/
 !**/src/test/**/target/
 
