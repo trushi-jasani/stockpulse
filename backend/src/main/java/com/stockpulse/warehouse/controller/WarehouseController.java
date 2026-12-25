@@ -1,9 +1,9 @@
-package org.stockpulse.warehouse.controller;
+package com.stockpulse.warehouse.controller;
 
 import jakarta.validation.Valid;
-import org.stockpulse.warehouse.dto.WarehouseRequest;
-import org.stockpulse.warehouse.dto.WarehouseResponse;
-import org.stockpulse.warehouse.service.WarehouseService;
+import com.stockpulse.warehouse.dto.WarehouseRequest;
+import com.stockpulse.warehouse.dto.WarehouseResponse;
+import com.stockpulse.warehouse.service.WarehouseService;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
