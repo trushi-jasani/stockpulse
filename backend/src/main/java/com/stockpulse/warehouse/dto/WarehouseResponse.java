@@ -1,6 +1,6 @@
-package org.stockpulse.warehouse.dto;
+package com.stockpulse.warehouse.dto;
 
-import org.stockpulse.warehouse.entity.Warehouse;
+import com.stockpulse.warehouse.entity.Warehouse;
 import java.time.LocalDateTime;
 
 public class WarehouseResponse {

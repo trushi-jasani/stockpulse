@@ -1,9 +1,12 @@
-package org.stockpulse.warehouse.service;
+package com.stockpulse.warehouse.service;
 
-import org.stockpulse.warehouse.dto.WarehouseRequest;
-import org.stockpulse.warehouse.dto.WarehouseResponse;
-import org.stockpulse.warehouse.entity.Warehouse;
-import org.stockpulse.warehouse.repository.WarehouseRepository;
+
+import com.stockpulse.common.ConflictException;
+import com.stockpulse.common.ResourceNotFoundException;
+import com.stockpulse.warehouse.dto.WarehouseRequest;
+import com.stockpulse.warehouse.dto.WarehouseResponse;
+import com.stockpulse.warehouse.entity.Warehouse;
+import com.stockpulse.warehouse.repository.WarehouseRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -18,8 +21,10 @@ public class WarehouseService {
     }
 
     public WarehouseResponse createWarehouse(WarehouseRequest request) {
-        if (warehouseRepository.existsByCodeIgnoreCase(request.getCode())) {
-            throw new IllegalArgumentException("Warehouse code already exists");
+        if (warehouseRepository.existsByCodeIgnoreCase(
+                request.getCode().trim())) {
+
+            throw new ConflictException("Warehouse code already exists");
         }
 
         Warehouse warehouse = new Warehouse();
@@ -43,10 +48,12 @@ public class WarehouseService {
     public WarehouseResponse updateWarehouse(Long id, WarehouseRequest request) {
         Warehouse warehouse = findActiveWarehouse(id);
 
-        warehouseRepository.findByCodeIgnoreCase(request.getCode())
+        warehouseRepository.findByCodeIgnoreCase(
+                        request.getCode().trim())
                 .filter(existing -> !existing.getId().equals(id))
                 .ifPresent(existing -> {
-                    throw new IllegalArgumentException("Warehouse code already exists");
+                    throw new ConflictException(
+                            "Warehouse code already exists");
                 });
 
         applyRequest(warehouse, request);
@@ -62,7 +69,8 @@ public class WarehouseService {
     private Warehouse findActiveWarehouse(Long id) {
         return warehouseRepository.findById(id)
                 .filter(Warehouse::isActive)
-                .orElseThrow(() -> new IllegalArgumentException("Warehouse not found: " + id));
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Warehouse not found: " + id));
     }
 
     private void applyRequest(Warehouse warehouse, WarehouseRequest request) {
