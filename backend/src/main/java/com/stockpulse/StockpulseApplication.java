@@ -9,5 +9,4 @@ public class StockpulseApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(StockpulseApplication.class, args);
 	}
-
 }
