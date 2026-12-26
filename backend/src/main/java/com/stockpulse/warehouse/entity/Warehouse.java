@@ -1,4 +1,4 @@
-package com.stockpulse.warehouse.entity;
+package org.stockpulse.warehouse.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDateTime;

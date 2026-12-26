@@ -1,4 +1,4 @@
-package com.stockpulse.warehouse.dto;
+package org.stockpulse.warehouse.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
