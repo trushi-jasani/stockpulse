@@ -1,6 +1,4 @@
-
 package com.stockpulse.auth.controller;
-
 import com.stockpulse.auth.service.AuthService;
 import com.stockpulse.user.dto.LoginRequest;
 import com.stockpulse.user.dto.LoginResponse;

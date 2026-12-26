@@ -1,9 +1,9 @@
-package org.stockpulse.warehouse.service;
+package com.stockpulse.warehouse.service;
 
-import org.stockpulse.warehouse.dto.WarehouseRequest;
-import org.stockpulse.warehouse.dto.WarehouseResponse;
-import org.stockpulse.warehouse.entity.Warehouse;
-import org.stockpulse.warehouse.repository.WarehouseRepository;
+import com.stockpulse.warehouse.dto.WarehouseRequest;
+import com.stockpulse.warehouse.dto.WarehouseResponse;
+import com.stockpulse.warehouse.entity.Warehouse;
+import com.stockpulse.warehouse.repository.WarehouseRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

@@ -1,5 +1,5 @@
 package com.stockpulse.user.service;
-
+import com.stockpulse.warehouse.repository.WarehouseRepository;
 import com.stockpulse.common.ConflictException;
 import com.stockpulse.common.ResourceNotFoundException;
 import com.stockpulse.user.dto.RegisterRequest;

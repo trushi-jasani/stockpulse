@@ -1,6 +1,6 @@
-package org.stockpulse.warehouse.repository;
+package com.stockpulse.warehouse.repository;
 
-import org.stockpulse.warehouse.entity.Warehouse;
+import com.stockpulse.warehouse.entity.Warehouse;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
